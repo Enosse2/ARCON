@@ -1,0 +1,6 @@
+{
+  "name": "ARCON Engenharia",
+  "description": "Website moderno e profissional para a ARCON Engenharia, sediada em Maputo, Moçambique. Precisão técnica, inovação estrutural e resultados que perduram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

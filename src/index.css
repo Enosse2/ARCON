@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-heading: "Exo 2", sans-serif;
+  --font-subtitle: "Nunito Sans", sans-serif;
+  --font-sans: "Open Sans", ui-sans-serif, sans-serif;
+
+  /* Brand Colors */
+  --color-azul-principal: #1E9FD4;
+  --color-azul-medio: #0D7EB5;
+  --color-azul-escuro: #0A5C8A;
+  --color-azul-claro: #6DD5F5;
+  --color-cinza-suave: #F5F8FB;
+  --color-cinza-texto: #2D3748;
+  --color-cinza-medio: #64748B;
+  --color-branco: #FFFFFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+  }
+
+  .font-subtitle-style {
+    font-family: var(--font-subtitle);
+    font-weight: 600;
+  }
+}
+
+/* Wave Animations */
+@keyframes wave-move-1 {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(-25%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes wave-move-2 {
+  0% { transform: translateX(0px); }
+  50% { transform: translateX(30%); }
+  100% { transform: translateX(0px); }
+}
+
+.animate-wave-1 {
+  animation: wave-move-1 12s linear infinite;
+}
+
+.animate-wave-2 {
+  animation: wave-move-2 16s ease-in-out infinite;
+}
+
+/* Draw SVG Line Logo Loader */
+@keyframes draw-logo {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-draw-logo {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: draw-logo 2.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* WhatsApp Ripple Pulse */
+@keyframes pulse-ripple {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4), 0 0 0 10px rgba(34, 197, 94, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 0 15px rgba(34, 197, 94, 0), 0 0 0 25px rgba(34, 197, 94, 0);
+  }
+}
+
+.animate-whatsapp-pulse {
+  animation: pulse-ripple 1.8s infinite;
+}
+
+/* Timeline Dotted Line Reveal */
+@keyframes border-grow {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+.timeline-line {
+  animation: border-grow 1s ease-out forwards;
+}
